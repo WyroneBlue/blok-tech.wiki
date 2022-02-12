@@ -12,12 +12,15 @@
 * Wanneer ik **gematcht ben met iemand**, wil ik **die persoon een bericht kunnen sturen**, zodat ******ik een afspraak zou kunnen maken**.
 
 ### Requirements List
+* Register/loginsysteem
 * Routekaart/verwijzing
 * Matchingsysteem
 * Een ratingsysteem
 * Een berichtsysteem
+* Restaurant toevoegen/Todo
 
 ### Concept Research
+[De Suppr App](http://www.suppr-app.com/) heeft/had ook een soortgelijk concept, waarbij je bepaalde restaurants/cafe's waar je bent geweest kan reviewen en met mensen kunt connecten die dezelfde restaurants als jij willen bezoeken. Een goed iets wat zij hebben gedaan, is ervoor zorgen dat je bepaalde functionaliteiten ook kunt doen zonder in te loggen. Waar ik denk dat er verbeteringen liggen, is in het loginsysteem zelf, want je moest via facebook inloggen en dit moet eigenlijk een vrije keuze zijn.
 
  
 ### Wireframe
