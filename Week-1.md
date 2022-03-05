@@ -1,5 +1,3 @@
-# Huiswerk Week 1
-
 ## Git Research
 
 ## Concept
