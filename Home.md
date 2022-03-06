@@ -1,1 +1,1 @@
-Welcome to the blok-tech wiki!
+Deze wiki is bedoeld om het proces te laten zien van mijn feature die uiteindelijk gebouwd gaat worden. Hierin kan teruggevonden worden waarom ik bepaalde keuzes heb gemaakt en welke technieken er worden gebruikt.
