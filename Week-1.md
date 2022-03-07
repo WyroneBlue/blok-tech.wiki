@@ -29,4 +29,9 @@ Ik hoef nu dus alleen het ratingsysteen te maken, omdat we maar 1 feature hoeven
 [De Suppr App](http://www.suppr-app.com/) heeft/had ook een soortgelijk concept, waarbij je bepaalde restaurants/cafe's waar je bent geweest kan reviewen en met mensen kunt connecten die dezelfde restaurants als jij willen bezoeken. Een goed iets wat zij hebben gedaan, is ervoor zorgen dat je bepaalde functionaliteiten ook kunt doen zonder in te loggen. Waar ik denk dat er verbeteringen liggen, is in het loginsysteem zelf, want je moest via facebook inloggen en dit moet eigenlijk een vrije keuze zijn.
 
  
-### Wireframe
+### Wireframe/Design
+![Restaurant Detail](https://user-images.githubusercontent.com/82333022/157040211-d40792ff-c227-4e08-89b7-460316a8b94a.png)
+![Restaurant All Reviews](https://user-images.githubusercontent.com/82333022/157040224-3ee0681c-2eaf-40b2-a2e3-849afecf22b8.png)
+![Restaurant Review](https://user-images.githubusercontent.com/82333022/157040233-911ecf3a-29b2-4684-b2d7-bd7b07686897.png)
+
+
