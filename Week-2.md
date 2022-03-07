@@ -1,4 +1,4 @@
-## Git strategie
+## Version Control Strategie
 Voor dit project maak ik gebruik van git om mijn voortgang geregeld bij te houden en aanpassingen terug te draaien als dit nodig zal zijn. Na elke werkende aanpassing, zal ik mijn aanpassingen committen en pushen naar git. Dit zorgt ervoor dat elke versie die op github staat werkend is.
 
 ## Backend
