@@ -36,4 +36,10 @@ Bij Blok Tech gaat het minder om het design en meer om de functionaliteit. Ondan
 ![Restaurant All Reviews](https://user-images.githubusercontent.com/82333022/157040224-3ee0681c-2eaf-40b2-a2e3-849afecf22b8.png)
 ![Restaurant Review](https://user-images.githubusercontent.com/82333022/157040233-911ecf3a-29b2-4684-b2d7-bd7b07686897.png)
 
+## Backend
+De applicatie gaat voor de backend gebruik maken van NodeJS. NodeJS is een backend javascript omgeving die javascript buiten de browser om kan runnen. Dit is best handig, want als je bij je frontend ook vooral javascript gebruikt hoef je niet perse meerdere talen te gebruiken, maar gebruik je dus javascript voor de frontend en voor de backend. Voor NodeJS gebruik ik ook het 'Express' framework. Deze is heel handig voor het opzetten van een server en routersysteem.
 
+Voor de NodeJS en Express met er ook gebruik gemaakt worden van verschillende packages die handig zijn voor de app zelf en voor de development "devDependencies". Nodemon is bijvoorbeeld een van de eerste dependencies die we hebben gebruikt en deze is heel handig als je aan het coderen bent en dingen wilt uitproberen zonder dat je steeds de server opnieuw moet opstarten.
+
+## Frontend
+Voor frontend gaan we ons focussen op het schrijven van goede en moderne Javascript(ES6) en het gebruik van "Progressive Enhancement". Progressive enhancement is eigenlijk een bepaald soort functie of element dat de experience van de gebruiker beter kan maken, maar dat het zonder de functie nog steeds kan blijven werken. Dit zal dus op een of andere manier ook toegepast moeten worden in de applicatie.
