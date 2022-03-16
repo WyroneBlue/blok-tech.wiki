@@ -10,8 +10,10 @@ Voor dit project maak ik gebruik van git om mijn voortgang geregeld bij te houde
 Om dit concept te realiseren, wordt er voor de backend gebruik gemaakt van NodeJS in combinatie met express om de server op te zetten en de routes in te stellen. Verder wordt er gebruik gemaakt van body-parser. De body-parser package wordt gebruikt om data uit een request te halen.
 Om een goede structuur aan te houden maak ik gebruik van een MVC structuur die wordt gebruikt bij heel veel verschillende talen. Dit houdt in dat je routes, functies en views allemaal opgesplitst zijn in verschillende bestanden. Dit is goed voor de leesbaarheid, goed te navigeren, maar ook makkelijker te debuggen.
 
+Hierna ben ik dus begonnen met de lege views te maken met de titel van de pagina of alles wel goed verliep en het routersysteem ook goed werkte. En om te kijken of de variabelen goed werden doorgegeven naar de views testte ik dit met hardcoded objects die nog niets uit de database kwamen, maar gewoon uit de route/functie zelf.
+
 ## Frontend
-Voor de frontend mogen we dus een template engine naar keuze gebruiken. Een template engine kan je gebruiken om data, die verstuurd is vanaf de backend server, dynamisch in te laden in je html met een speciale syntax, zodat bijvoorbeeld een ingelogde user niet "Hallo user" ziet, maar "Hallo Ymaro Blue" ziet, zonder dat dit hardcoded in de HTML staat.
+Voor de frontend views mogen we dus een template engine naar keuze gebruiken. Een template engine kan je gebruiken om data, die verstuurd is vanaf de backend server, dynamisch in te laden in je html met een speciale syntax, zodat bijvoorbeeld een ingelogde user niet "Hallo user" ziet, maar "Hallo Ymaro Blue" ziet, zonder dat dit hardcoded in de HTML staat.
 
 Ik heb naar verschillende template engines gekeken, zoals: Blade, EJS en Handlebars.
 Blade ken ik toevallig van een php framework Laravel die ik gebruik, dus dat vond ik wel grappig om even naar te kijken. Uiteindelijk bleek dit niet dezelfde Blade te zijn. Dus heb ik dit maar achterwege gelaten.
