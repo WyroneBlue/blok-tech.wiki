@@ -30,6 +30,8 @@ Ik hoef nu dus alleen het ratingsysteen te maken, omdat we maar 1 feature hoeven
 
  
 ### Wireframe/Design
+Bij Blok Tech gaat het minder om het design en meer om de functionaliteit. Ondanks dit wil ik toch een mooi en strak design hebben die ik kan gaan uitwerken. Voor het design heb ik gekozen voor iets dat makkelijk te gebruiken lijkt. En voor de kleuren heb ik gekozen voor 2 tinten geel en wit, omdat ik wil dat de app veel aandacht krijgt. En geel is een kleur die daarvoor kan zorgen https://jenndavid.com/colors-that-influence-food-sales-infographic/
+
 ![Restaurant Detail](https://user-images.githubusercontent.com/82333022/157040211-d40792ff-c227-4e08-89b7-460316a8b94a.png)
 ![Restaurant All Reviews](https://user-images.githubusercontent.com/82333022/157040224-3ee0681c-2eaf-40b2-a2e3-849afecf22b8.png)
 ![Restaurant Review](https://user-images.githubusercontent.com/82333022/157040233-911ecf3a-29b2-4684-b2d7-bd7b07686897.png)
