@@ -120,4 +120,4 @@ Om mijn functie uit te werken ben ik gaan kijken naar het gebruik van forms en r
 Verder heb ik het router systeem heb ik iets verder uitgewerkt en verder opgesplitst voor een nog betere mvc structuur door voor elke pagina een andere "controller" file aan te maken. Zodat ik gelijk weet in welk bestand ik moet zijn als ik iets wil aanpassen.
 
 ## Frontend
-Bij het maken van de views met express-handlebars en sass heb ik ook frontend javascript toegevoegd voor een kleine microinteractie, wanneer je een restaurant toevoegt aan je favorieten.
+Bij het maken van de views met express-handlebars en sass heb ik ook frontend javascript toegevoegd voor een kleine microinteractie, wanneer je een restaurant toevoegt aan je favorieten. Het hartje doet dan een kleine animatie.
