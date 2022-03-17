@@ -7,7 +7,7 @@ Markdown is een hele lichte markup language. Dit is handig voor mensen die niet 
 Voor dit project maak ik gebruik van git om mijn voortgang geregeld bij te houden en aanpassingen terug te draaien als dit nodig zal zijn. Na elke werkende aanpassing, zal ik mijn aanpassingen committen en pushen naar git. Dit zorgt ervoor dat elke versie die op github staat werkend is. Ik ben wel blij dat ik al redelijk goed kan omgaan met git en markdown door voorgaande projecten en opleiding, zodat ik daar niet echt heel veel aandacht aan hoefde te besteden.
 
 ## Backend
-Om dit concept te realiseren, wordt er voor de backend gebruik gemaakt van NodeJS in combinatie met express om de server op te zetten en de routes in te stellen. Verder wordt er gebruik gemaakt van body-parser. De body-parser package wordt gebruikt om data uit een request te halen.
+Om dit concept te realiseren, wordt er voor de backend gebruik gemaakt van NodeJS in combinatie met express om de server op te zetten en de routes in te stellen. 
 Om een goede structuur aan te houden maak ik gebruik van een MVC structuur die wordt gebruikt bij heel veel verschillende talen. Dit houdt in dat je routes, functies en views allemaal opgesplitst zijn in verschillende bestanden. Dit is goed voor de leesbaarheid, goed te navigeren, maar ook makkelijker te debuggen.
 
 Hierna ben ik dus begonnen met de lege views te maken met de titel van de pagina of alles wel goed verliep en het routersysteem ook goed werkte. En om te kijken of de variabelen goed werden doorgegeven naar de views testte ik dit met hardcoded objects die nog niets uit de database kwamen, maar gewoon uit de route/functie zelf.
