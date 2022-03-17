@@ -24,3 +24,42 @@ Blade ken ik toevallig van een PHP framework Laravel die ik gebruik, dus dat von
 
 Daarnaast keek ik naar EJS, omdat die vooral in de slides werd gebruikt, maar de syntax om de variabelen te displayen met `<%= name %>` vond ik helemaal niks. Dus uiteindelijk heb ik dus toch gekozen voor Handlebars. Ik zag wel dat deze iets lastiger was om werkend te krijgen, maar ik wilde mezelf ook een beetje een challenge geven.
 Voor de views maak ik dus gebruik van Handlebars en dan specifiek de package "express-handlebars". Deze package is beter te combineren met express en maakt de opzet van originele Handlebars korter en simpeler. "express-handlebars" wordt gebruikt om dynamische views te returnen als je naar een bepaalde route gaat.
+Wat ook erg handig is bij express-handlebars is de manier hoe je partials kan toevoegen en dus eigenlijk 1 main template maakt, waardoor je de head en navigatie maar 1 keer hoeft toe te voegen.
+
+```
+<!DOCTYPE html>
+<html lang="en">
+{{> head }}
+<body>
+    {{> nav }}
+    <main>
+        {{{body}}}
+    </main>
+    {{!-- {{> footer }} --}}
+    <script src="/public/js/app.js"></script>
+</body>
+</html>
+```
+
+En de onderstaande navigatie wordt dan bij de {{> nav}} ingeladen
+```
+<header>
+    <ul>
+        <li>
+            <a href="/"><img src="/public/images/icons/home.svg" alt="Home icon"></a>
+        </li>
+        <li>
+            <a href="/restaurants"><img src="/public/images/icons/restaurants.svg" alt="Restaurant icon"></a>
+        </li>
+        <li>
+            <a href="/matches"><img src="/public/images/icons/matches.svg" alt="Matchcards icon"></a>
+        </li>
+        <li>
+            <a href="/messages"><img src="/public/images/icons/msg.svg" alt="Message icon"></a>
+        </li>
+        <li>
+            <a href="/profile"><img src="/public/images/icons/profile.svg" alt="Profile icon"></a>
+        </li>
+    </ul>
+</header>
+```
