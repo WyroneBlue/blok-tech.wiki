@@ -1,8 +1,123 @@
+## Visual Studio Code
+
+### Thema + Colors
+Zelf gebruik ik Visual Studio Code al 5/6 jaar, dus heb ik niet echt verder research gedaan naar verschillende thema's en kleuropties voor dit project, omdat ik dit al heb gedaan. Ik heb wel een klein lijstje met de thema en opties die ik gebruik voor mijn Visual Studio Code.
+Thema:
+- Material Dark Soda
+- VSCode Icons
+- Git bash Terminal
+
+### Extensies
+Wel heb ik gekeken naar vershcillende extensies die mij kunnen helpen bij het schrijven van code. Deze lijst bestaat uit bestaande extensies die ik al had en nieuwe die specifiek voor dit project zijn geinstalleerd.
+
+**Nieuwe extensies:**
+- Handlebars
+- Handlebars Snippets
+- Express Snippets
+- Expressjs Snippets
+- ExpressJs 4 Snippets
+- Nodejs Snippets
+- Mongo Snippets
+
+
+**Bestaande extensies:**
+- HTML Snippets
+- HTML CSS Support
+- StandardJS
+- JavaScript (ES6) code snippets
+- tabnine (Wordt gebruikt om te voorspellen wat je als volgende woord/variabel zou kunnen typen)
+- RDoc README Previewer (Wordt gebruikt om de readme te kunnen previewen)
+
 ## Coding Standards
+Om ervoor te zorgen dat mijn code netjes en consistent is maak ik gebruik van bepaalde extensies en linters.
 
 ### Linting
+Als linter heb ik gebruik gemaakt van Eslint. Deze kende ik zelf al en werd ook al veel besproken bij de studenten. 
+Mijn settings voor de linter zijn als volgt.
+```
+    "rules": {
+        "semi": ["error", "always"],
+        "quotes": ["off", "double"],
+        "indent": ["error", "tab"]
+    }
+```
+Deze regels zorgen ervoor dat ik een semicolon op de juiste plekken plaats. De quotes altijd double quotes moeten zijn, maar dit vond ik op het moment niet zo fijn dus heb ik die uitgeschakeld voor dit moment. En als laatst dat ie zorgt dat mijn code ook goed genest is met in tab naar rechts.
+
+### Formatting
+Als formatter maak ik gebruik van prettier en deze extend ik ook aan mijn linter, zodat wanneer ik mijn code opsla, deze ook gelijk wordt geformat naar de regels van mijn code, dus 1 tab inspringen en een semicolon waar deze nodig is.
+
+```
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    },
+    "eslint.validate": ["javascript"]
+}
+```
 
 ## Sass
+Voor dit project maak ik voor de css gebruik van Sass. Sass is een scripting taal die na het schrijven omgezet wordt, of eigenlijk omgezet moet worden, naar css. Want de browser kan sass zelf niet lezen. Sass is handig, omdat je de variablen makkelijker kan maken en aanroepen met bijvoorbeeld
+```
+$body-color
+```
+in plaats van
+```
+var(--body-color)
+```
 
-## Deployment
+Wat ik zelf ook super handig vind is dat je kan nesten in Sass, zodat je niet heel vaak dubbele code hoeft te schrijven. Ook vind ik het veel overzichtelijker en bespaar je ook ruimte
 
+```
+header{
+    position: fixed;
+    bottom:0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: $footer-height;
+    padding: 10px 20px;
+    background-color: $header-color;
+    box-shadow: 0px 0px 2px black; 
+    z-index: 99;
+
+    ul {
+        display: flex;
+        justify-content: space-evenly;
+        width: inherit;
+        gap: 0.5em;
+
+        li {
+            position: relative;
+            padding: 5px 10px;
+            height: 50px;
+            width: 50px;
+            background-color: $btn-color;
+            border-radius: 50%;
+            
+            a{
+                color: black;
+                display: grid;
+                place-items: center;
+                height: 100%;
+                width: 100%;
+            }
+```
+
+En dit wordt dan omgezet naar standaard css. Om de sass van mijn project te compilen(omzetten) naar css maak ik gebruik van node-sass. Ik heb een script in mijn package.json staan die ik tijdens het programmeren run, zodat ik alleen op hoef te slaan en dan wordt de sass gecompiled.
+
+```
+"scripts": {
+    ---,
+    ---,
+    "sass": "node-sass --watch resources/sass/app.scss -o public/css --output-style compressed",
+},
+```
+
+## Backend
+Om mijn functie uit te werken ben ik gaan kijken naar het gebruik van forms en request. Om de data uit mijn formulier te halen maak ik gebruik van de body-parser package. De informatie komt dan in de body van het request object in je route. 
+
+Verder heb ik het router systeem heb ik iets verder uitgewerkt en verder opgesplitst voor een nog betere mvc structuur door voor elke pagina een andere "controller" file aan te maken. Zodat ik gelijk weet in welk bestand ik moet zijn als ik iets wil aanpassen.
+
+## Frontend
+Bij het maken van de views met express-handlebars en sass heb ik ook frontend javascript toegevoegd voor een kleine microinteractie, wanneer je een restaurant toevoegt aan je favorieten.
