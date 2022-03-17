@@ -1,13 +1,36 @@
 ## Deployment
+Om de applicatie online te zetten heb ik gekeken naar 2 opties. De webhsting(NodeJS) van namecheap en heroku. Ik ben gaan kijken naar namecheap, omdat ik daar zelf ook een webhosting pakket heb waar mijn portfolio op staat, maar helaas zag ik dat de node server steeds crashte als ik deze opstartte en het was ook nog al een gedoe.
+
+Daarna heb ik gekeken naar heroku. Vooral omdat ik deze naam al ken en ik via github ook een soort extra hosting bonus krijg. Daarnaast is er een hele goeie github integratie, waarbij je eigenlijk alleen je changes hoeft te pushen naar github zoals je eignelijk altijd al doet en dan maakt hij de build van je applicatie. Het enige wat er moet gebeuren, en dit hoeft ook maar 1x, is de .env variablen toevoegen via een menu. Dit is wel een beetje anders, maar zeker niet onhandig.
+
+Om deze redenen heb ik dus gekozen voor
+![download](https://user-images.githubusercontent.com/82333022/158722982-4da0722c-8aa5-4616-9b1b-49278e3df0ea.png)
 
 ## Backend
 
-### Database Structuur
+### Database & Mongoose
+Voor de Database wordt gebruik gemaakt van MongoDB in combinatie met mongoose. ik vind zelf mongoose wel prettig om mee te werken als je het eenmaal werkend krijgt. De functies die je gebruikt om bijvoorbeeld data op te halen of op te slaan met 
+```
+Model.find()
+```
+lijkt mij heel vanzelfsprekend. Het enige wat wel moeilijk was om te vinden is hoe ik die opgehaalde data dan kon gebruiken in de handlebars view.
+Want de data bleek altijd leeg te zijn in de view, maar niet in de controller.
 
-### Mongoose
-
+Dit heb ik kunnen fixen door 
 ### Model
-
+Om verschillende data op te slaan in de database in een collection, gebruik ik models om de stucuur van zo'n collection te bepalen.
+In deze "Model" kan je properties bepalen en wat voor datatype die propery moet zijn.
+Hieronder een voorbeeld van mijn Review Model.
+```
+const ReviewSchema = new Schema({
+	restaurant_slug: String,
+	rating: Number,
+	remark: String,
+	anon: Boolean,
+	created: {type: Date, default: Date.now},
+	user: { type: Schema.Types.ObjectId, ref: 'User' }
+});
+```
 ## Frontend
 
 ### formulier
