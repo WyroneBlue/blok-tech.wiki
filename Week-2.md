@@ -63,3 +63,5 @@ En de onderstaande navigatie wordt dan bij de {{> nav}} ingeladen
     </ul>
 </header>
 ```
+
+En de plek van de {{{ body }}} is de view die wordt geladen die in een route staat, maar dat is dan alleen de body zonder head, header, navigatie of footer.
