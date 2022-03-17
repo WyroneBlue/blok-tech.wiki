@@ -25,6 +25,9 @@ Voor de individuele opdracht moeten we 1 feature maken. En de Job Story die daar
 
 Ik hoef nu dus alleen het ratingsysteem te maken, omdat we maar 1 feature hoeven te maken.
 
+### Doelgroep
+De doelgroep van de Matchtaurant app is minimaal jongeren vanaf 16 jaar tot jongvolwassenen die interesse hebben in het bezoeken van nieuwe restaurants en cafe's en daarbij ok graag nieuwe mensen willen ontmoeten. De minimale leeftijd hoort erbij omdat we niet willen hebben dat kinderen van 9/10/11 zomaar iedereen gaan ontmoeten, vooral omdat kinderen steeds jonger een telefoon hebben. 
+
 ### Concept Research
 [De Suppr App](http://www.suppr-app.com/) heeft/had ook een soortgelijk concept, waarbij je bepaalde restaurants/cafe's waar je bent geweest kan reviewen en met mensen kunt connecten die dezelfde restaurants als jij willen bezoeken. Een goed iets wat zij hebben gedaan, is ervoor zorgen dat je bepaalde functionaliteiten ook kunt doen zonder in te loggen. Waar ik denk dat er verbeteringen liggen, is in het loginsysteem zelf, want je moest via facebook inloggen en dit moet eigenlijk een vrije keuze zijn.
 
