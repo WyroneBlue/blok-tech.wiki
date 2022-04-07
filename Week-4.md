@@ -10,14 +10,14 @@ Om deze redenen heb ik dus gekozen voor
 
 ### Database & Mongoose
 Voor de Database wordt gebruik gemaakt van MongoDB in combinatie met Mongoose. ik vind zelf Mongoose wel prettig om mee te werken als je het eenmaal werkend krijgt. De functies die je gebruikt om bijvoorbeeld data op te halen of op te slaan met 
-```
+```js
 Model.find()
 ```
 lijkt mij heel vanzelfsprekend. Het enige wat wel moeilijk was om te vinden is hoe ik die opgehaalde data dan kon gebruiken in de handlebars view.
 Want de data bleek altijd leeg te zijn in de view, maar niet in de controller.
 
 Dit heb ik kunnen fixen door lean toe te voegen
-```
+```js
 Model.find().lean()
 ```
 
@@ -30,7 +30,7 @@ Daarom maak ik dus ook gebruik van async await.
 Om verschillende data op te slaan in de database in een collection, gebruik ik models om de stucuur van zo'n collection te bepalen.
 In deze "Model" kan je properties bepalen en wat voor datatype die property moet zijn.
 Hieronder een voorbeeld van mijn Review Model.
-```
+```js
 const ReviewSchema = new Schema({
 	restaurant_slug: String,
 	rating: Number,
