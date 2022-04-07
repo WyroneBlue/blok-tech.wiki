@@ -34,7 +34,7 @@ Om ervoor te zorgen dat mijn code netjes en consistent is, maak ik gebruik van b
 ### Linting
 Als linter heb ik gebruik gemaakt van Eslint. Deze kende ik zelf al en werd ook al veel besproken bij de studenten. 
 Mijn settings voor de linter zijn als volgt.
-```
+```json
     "rules": {
         "semi": ["error", "always"],
         "quotes": ["off", "double"],
@@ -46,7 +46,7 @@ Deze regels zorgen ervoor dat ik een semicolon op de juiste plekken plaats. De q
 ### Formatting
 Als formatter maak ik gebruik van Prettier en deze extend ik ook aan mijn linter(Eslint), zodat wanneer ik mijn code opsla, deze ook gelijk wordt geformat naar de regels van mijn code, dus 1 tab inspringen en een semicolon waar deze nodig is.
 
-```
+```json
 {
     "editor.codeActionsOnSave": {
         "source.fixAll.eslint": true
@@ -57,17 +57,17 @@ Als formatter maak ik gebruik van Prettier en deze extend ik ook aan mijn linter
 
 ## Sass
 Voor dit project maak ik voor de CSS gebruik van Sass. Sass is een scripting taal die na het schrijven omgezet wordt, of eigenlijk omgezet moet worden, naar CSS. Want de browser kan Sass zelf niet lezen. Sass is handig, omdat je de variabelen makkelijker kan maken en aanroepen met bijvoorbeeld
-```
+```scss
 $body-color
 ```
 in plaats van
-```
+```css
 var(--body-color)
 ```
 
 Wat ik zelf ook super handig vind, is dat je kan nesten in Sass, zodat je niet heel vaak dubbele code hoeft te schrijven. Ook vind ik het veel overzichtelijker en bespaar je ook ruimte
 
-```
+```scss
 header{
     position: fixed;
     bottom:0;
@@ -106,7 +106,7 @@ header{
 
 En dit wordt dan omgezet naar standaard CSS. Om de Sass van mijn project te compilen(omzetten) naar CSS maak ik gebruik van node-sass. Ik heb een script in mijn package.json staan die ik tijdens het programmeren run, zodat ik alleen op hoef te slaan en dan wordt de Sass gecompiled.
 
-```
+```json
 "scripts": {
     ---,
     ---,
