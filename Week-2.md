@@ -26,7 +26,7 @@ Daarnaast keek ik naar EJS, omdat die vooral in de slides werd gebruikt, maar de
 Voor de views maak ik dus gebruik van Handlebars en dan specifiek de package "express-handlebars". Deze package is beter te combineren met express en maakt de opzet van originele Handlebars korter en simpeler. "express-handlebars" wordt gebruikt om dynamische views te returnen als je naar een bepaalde route gaat.
 Wat ook erg handig is bij express-handlebars is de manier hoe je partials kan toevoegen en dus eigenlijk 1 main template maakt, waardoor je de head en navigatie maar 1 keer hoeft toe te voegen.
 
-```
+```hbs
 <!DOCTYPE html>
 <html lang="en">
 {{> head }}
@@ -41,8 +41,8 @@ Wat ook erg handig is bij express-handlebars is de manier hoe je partials kan to
 </html>
 ```
 
-En de onderstaande navigatie wordt dan bij de {{> nav}} ingeladen
-```
+En de onderstaande navigatie wordt dan bij de ```{{> nav}}``` ingeladen
+```html
 <header>
     <ul>
         <li>
@@ -64,4 +64,4 @@ En de onderstaande navigatie wordt dan bij de {{> nav}} ingeladen
 </header>
 ```
 
-En de plek van de {{{ body }}} is de view die wordt geladen die in een route staat, maar dat is dan alleen de body zonder head, header, navigatie of footer.
+En de plek van de ```{{{ body }}}``` is de view die wordt geladen die in een route staat, maar dat is dan alleen de body zonder head, header, navigatie of footer.
