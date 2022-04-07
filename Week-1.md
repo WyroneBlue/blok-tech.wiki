@@ -1,5 +1,3 @@
-## Git Research
-
 ## Concept
 Mijn concept is een restaurant test matching app, waarbij je dus met andere mensen restaurants kan bezoeken die op dezelfde plek willen eten. Dit hoeft niet per se een date te zijn, maar kan natuurlijk ook vriendschappelijk. 
 
