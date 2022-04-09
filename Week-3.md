@@ -32,7 +32,16 @@ Wel heb ik gekeken naar verschillende extensies die mij kunnen helpen bij het sc
 Om ervoor te zorgen dat mijn code netjes en consistent is, maak ik gebruik van bepaalde extensies en linters.
 
 ### Linting
-Als linter heb ik gebruik gemaakt van Eslint. Deze kende ik zelf al en werd ook al veel besproken bij de studenten. 
+Er zijn verschillende soorten linters. Een paar van de bekendste linters zijn: JSLint, JSHint en ESLint.
+Ik ben dus tussen deze 3 linters gaan onderzoeken welke het beste past mij bij.
+JSLint viel eigenlijk wel gelijk af om het feit dat je eigenlijk geen configuraties kon maken en je eigen regels kan toepassen.
+Dus ben ik verder gaan kijken tussen JSHint en ESLint.
+
+Het eerste wat mij gelijk opviel is dat ESLint 7.7miljoen keer wordt gebruikt in vergelijking tot 283 duizend.
+Dat betekent niet perse dat ESLint gelijk beter is, maar het laat wel zien dat veel meer mensen gebruik ervan maken en dat de support ook veel groter is.
+Los daarvan ben ik er ook achtergekomen dat ESLint veel meer opties heeft in vergelijking met JSHint. Er zijn dus bepaalde rules die niet in andere linters voor komen en je kan de linter extenden met plugins om bijvoorbeeld ook de fromatting te doen.
+
+Daarom heb ik gebruik gemaakt van Eslint. Los van de hierboven benoemde punten kende ik ESLint zelf al en werd de linter ook al veel besproken bij de studenten. Dus dit versterkte mijn keuze voor ESLint ook.
 Mijn settings voor de linter zijn als volgt.
 ```json
     "rules": {
