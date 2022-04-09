@@ -22,7 +22,46 @@ Voor de frontend views mogen we dus een template engine naar keuze gebruiken. Ee
 Ik heb naar verschillende template engines gekeken, zoals: Blade, EJS en Handlebars.
 Blade ken ik toevallig van een PHP framework Laravel die ik gebruik, dus dat vond ik wel grappig om even naar te kijken. Uiteindelijk bleek dit niet dezelfde Blade te zijn. Dus heb ik dit maar achterwege gelaten.
 
-Daarnaast keek ik naar EJS, omdat die vooral in de slides werd gebruikt, maar de syntax om de variabelen te displayen met `<%= name %>` vond ik helemaal niks. Dus uiteindelijk heb ik dus toch gekozen voor Handlebars. Ik zag wel dat deze iets lastiger was om werkend te krijgen, maar ik wilde mezelf ook een beetje een challenge geven.
+Dus daarna ben ik verder gaan kijken naar EjS en Handlebars.
+Als ik kijk naar de documentatie van ejs om te gebruiken in combinatie met express, lijkt dit veel makkelijker om op te zetten dan hbs.
+
+Maar als ik dan kijk naar de syntax die voor ejs gebruikt wordt lijkt deze voor mij persoonlijk heel onoverzichtelijk. De manier hoe je loops maakt en variablen displayt op EJS:
+
+```ejs
+<ul>
+    <% users.forEach(function(user) { %>
+        <li>
+            <h2><%= user.username%></h2>
+            <p><%= user.name%></p> 
+        </li>
+    <% }); %>
+</ul>
+```
+en
+
+```ejs
+<p><%= name %></p>
+```
+
+Vind ik dus veel onoverzichtelijker dan hoe je dat schrijft in Handlebars:
+```hbs
+<ul>
+    {{#each users}}
+        <li>
+            <h2>{{ username }}</h2>
+            <p>{{ name }}</p>
+        </li>
+    {{/each}}
+</ul>
+```
+en
+
+```hbs
+<p>{{ name }}</p>
+```
+
+Dus uiteindelijk heb ik dus toch gekozen voor Handlebars. Ik zag wel dat deze iets lastiger was om werkend te krijgen, maar ik wilde mezelf ook een beetje een challenge geven.
+
 Voor de views maak ik dus gebruik van Handlebars en dan specifiek de package "express-handlebars". Deze package is beter te combineren met express en maakt de opzet van originele Handlebars korter en simpeler. "express-handlebars" wordt gebruikt om dynamische views te returnen als je naar een bepaalde route gaat.
 Wat ook erg handig is bij express-handlebars is de manier hoe je partials kan toevoegen en dus eigenlijk 1 main template maakt, waardoor je de head en navigatie maar 1 keer hoeft toe te voegen.
 
