@@ -64,7 +64,7 @@ Als formatter maak ik gebruik van Prettier en deze extend ik ook aan mijn linter
 }
 ```
 
-## CSS Preprocessor
+## CSS Preprocessors
 
 Voor dit project maak ik voor de CSS gebruik van een CSS preprocessor.
 Een CSS preprocessor extend eigenlijk de basis functionaliteit van normale css met extra functionaliteiten met behulp van een scripting taal. Er zijn verschillende css preprocessors, zoals: Sass, Less en Stylus om maar even de populairste op te noemen. Deze hebben elk hun eigen scripting taal/syntax.
@@ -97,9 +97,8 @@ body {
 }
 ```
 
-Ze kunnen ook allemaal gebruik maken van nesting op dezelde manier. Dus omdat deze functionaliteiten best hetzelfde zijn, ben ik gaan kijken welke het meest populair en integrated is bij andere developers. En dat is in dit geval Sass
-
-
+Ze kunnen ook allemaal gebruik maken van nesting op dezelde manier. Dus omdat deze functionaliteiten best hetzelfde zijn, ben ik gaan kijken welke het meest populair en integrated is bij andere developers. En van deze 3 preprocessors en eigenlijk alle preprocessors is Sass de bekendste en meest gebruikte preprocessor die wordt gesupport door een hele grote en actieve community. Ook wordt sass veel gebruikt in populaire frontend frameworks.
+Dus om deze reden heb ik er voor gekozen om ook sass te gebruiken.
 
 Hoe ik mijn sass/scss gebruik in plaats van css.
 ```scss
