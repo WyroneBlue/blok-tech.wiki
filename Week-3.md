@@ -69,9 +69,39 @@ Als formatter maak ik gebruik van Prettier en deze extend ik ook aan mijn linter
 Voor dit project maak ik voor de CSS gebruik van een CSS preprocessor.
 Een CSS preprocessor extend eigenlijk de basis functionaliteit van normale css met extra functionaliteiten met behulp van een scripting taal. Er zijn verschillende css preprocessors, zoals: Sass, Less en Stylus om maar even de populairste op te noemen. Deze hebben elk hun eigen scripting taal/syntax.
 
+Maar als je kijkt naar de functionaliteiten van deze preprocessors, lijken deze best wel veel op elkaar. Ze kunnen allemaal gebruik maken van variablen:
+Sass
+```scss
+$mainColor: #0982c1;
+ 
+body {
+  color: $mainColor;
+}
+```
+
+Less
+```less
+@mainColor: #0982c1;
+ 
+body {
+  color: @mainColor;
+}
+```
+
+Stylus
+```styl
+mainColor: #0982c1;
+ 
+body {
+  color mainColor;
+}
+```
+
+Ze kunnen ook allemaal gebruik maken van nesting op dezelde manier. Dus omdat deze functionaliteiten best hetzelfde zijn, ben ik gaan kijken welke het meest populair en integrated is bij andere developers. En dat is in dit geval Sass
 
 
-Voor dit project maak ik voor de CSS gebruik van Sass. Sass is een scripting taal die na het schrijven omgezet wordt, of eigenlijk omgezet moet worden, naar CSS. Want de browser kan Sass zelf niet lezen. Sass is handig, omdat je de variabelen makkelijker kan maken en aanroepen met bijvoorbeeld
+
+Hoe ik mijn sass/scss gebruik in plaats van css.
 ```scss
 $body-color
 ```
@@ -80,8 +110,7 @@ in plaats van
 var(--body-color)
 ```
 
-Wat ik zelf ook super handig vind, is dat je kan nesten in Sass, zodat je niet heel vaak dubbele code hoeft te schrijven. Ook vind ik het veel overzichtelijker en bespaar je ook ruimte
-
+En hier een voorbeeld hoe ik de nesting heb toegepast.
 ```scss
 header{
     position: fixed;
