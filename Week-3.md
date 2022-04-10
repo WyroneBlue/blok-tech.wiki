@@ -64,7 +64,13 @@ Als formatter maak ik gebruik van Prettier en deze extend ik ook aan mijn linter
 }
 ```
 
-## Sass
+## CSS Preprocessor
+
+Voor dit project maak ik voor de CSS gebruik van een CSS preprocessor.
+Een CSS preprocessor extend eigenlijk de basis functionaliteit van normale css met extra functionaliteiten met behulp van een scripting taal. Er zijn verschillende css preprocessors, zoals: Sass, Less en Stylus om maar even de populairste op te noemen. Deze hebben elk hun eigen scripting taal/syntax.
+
+
+
 Voor dit project maak ik voor de CSS gebruik van Sass. Sass is een scripting taal die na het schrijven omgezet wordt, of eigenlijk omgezet moet worden, naar CSS. Want de browser kan Sass zelf niet lezen. Sass is handig, omdat je de variabelen makkelijker kan maken en aanroepen met bijvoorbeeld
 ```scss
 $body-color
